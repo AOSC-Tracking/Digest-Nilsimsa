@@ -47,6 +47,8 @@ int nilsimsa(struct nsrecord *a,struct nsrecord *b);
 void aggregate(int n);
 void codetostr(struct nsrecord *a,char *str);
 int strtocode(char *str,struct nsrecord *a);
+void makecode(struct nsrecord *a);
+void clear(struct nsrecord *a);
 
 int accbuf(unsigned char *buf,int len,struct nsrecord *a);
 void dprint(char *msg);
